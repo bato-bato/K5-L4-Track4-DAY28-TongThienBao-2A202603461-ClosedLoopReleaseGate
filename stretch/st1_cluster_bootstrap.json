@@ -1,0 +1,201 @@
+{
+  "mshv": "2A202603461",
+  "n_boot": 2000,
+  "raw_clusters": [
+    {
+      "label": "v1_SafeRule",
+      "success_rate": 0.8667,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.2533,
+      "wilson_95": [
+        0.7583,
+        0.9309
+      ],
+      "wilson_width": 0.1725,
+      "episode_boot_95": [
+        0.7667,
+        0.95
+      ],
+      "episode_boot_width": 0.1833,
+      "cluster_boot_95": [
+        0.75,
+        0.9667
+      ],
+      "cluster_boot_width": 0.2167,
+      "width_ratio_cluster_vs_episode": 1.182
+    },
+    {
+      "label": "v2_monolith",
+      "success_rate": 0.5167,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.1988,
+      "wilson_95": [
+        0.3931,
+        0.6383
+      ],
+      "wilson_width": 0.2452,
+      "episode_boot_95": [
+        0.3833,
+        0.6337
+      ],
+      "episode_boot_width": 0.2504,
+      "cluster_boot_95": [
+        0.35,
+        0.6667
+      ],
+      "cluster_boot_width": 0.3167,
+      "width_ratio_cluster_vs_episode": 1.265
+    },
+    {
+      "label": "v2_dagger_only",
+      "success_rate": 0.6,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.2821,
+      "wilson_95": [
+        0.4737,
+        0.7143
+      ],
+      "wilson_width": 0.2406,
+      "episode_boot_95": [
+        0.4667,
+        0.7167
+      ],
+      "episode_boot_width": 0.25,
+      "cluster_boot_95": [
+        0.4333,
+        0.75
+      ],
+      "cluster_boot_width": 0.3167,
+      "width_ratio_cluster_vs_episode": 1.267
+    },
+    {
+      "label": "v2_staged_patch",
+      "success_rate": 0.9833,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.0,
+      "wilson_95": [
+        0.9114,
+        0.9971
+      ],
+      "wilson_width": 0.0856,
+      "episode_boot_95": [
+        0.95,
+        1.0
+      ],
+      "episode_boot_width": 0.05,
+      "cluster_boot_95": [
+        0.95,
+        1.0
+      ],
+      "cluster_boot_width": 0.05,
+      "width_ratio_cluster_vs_episode": 1.0
+    }
+  ],
+  "scene_correlated_clusters": [
+    {
+      "label": "v1_SafeRule",
+      "success_rate": 0.8667,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.5402,
+      "wilson_95": [
+        0.7583,
+        0.9309
+      ],
+      "wilson_width": 0.1725,
+      "episode_boot_95": [
+        0.7667,
+        0.95
+      ],
+      "episode_boot_width": 0.1833,
+      "cluster_boot_95": [
+        0.7167,
+        1.0
+      ],
+      "cluster_boot_width": 0.2833,
+      "width_ratio_cluster_vs_episode": 1.545
+    },
+    {
+      "label": "v2_monolith",
+      "success_rate": 0.5167,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.6833,
+      "wilson_95": [
+        0.3931,
+        0.6383
+      ],
+      "wilson_width": 0.2452,
+      "episode_boot_95": [
+        0.3833,
+        0.6337
+      ],
+      "episode_boot_width": 0.2504,
+      "cluster_boot_95": [
+        0.3,
+        0.7333
+      ],
+      "cluster_boot_width": 0.4333,
+      "width_ratio_cluster_vs_episode": 1.73
+    },
+    {
+      "label": "v2_dagger_only",
+      "success_rate": 0.6,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 1.0,
+      "wilson_95": [
+        0.4737,
+        0.7143
+      ],
+      "wilson_width": 0.2406,
+      "episode_boot_95": [
+        0.4667,
+        0.7167
+      ],
+      "episode_boot_width": 0.25,
+      "cluster_boot_95": [
+        0.3333,
+        0.8667
+      ],
+      "cluster_boot_width": 0.5333,
+      "width_ratio_cluster_vs_episode": 2.133
+    },
+    {
+      "label": "v2_staged_patch",
+      "success_rate": 0.9833,
+      "n_episodes": 60,
+      "n_clusters": 15,
+      "icc": 0.0,
+      "wilson_95": [
+        0.9114,
+        0.9971
+      ],
+      "wilson_width": 0.0856,
+      "episode_boot_95": [
+        0.95,
+        1.0
+      ],
+      "episode_boot_width": 0.05,
+      "cluster_boot_95": [
+        0.95,
+        1.0
+      ],
+      "cluster_boot_width": 0.05,
+      "width_ratio_cluster_vs_episode": 1.0
+    }
+  ],
+  "empirical_coverage_simulation": {
+    "n_trials": 300,
+    "nominal_confidence": 0.95,
+    "true_mean": 0.75,
+    "cluster_dist": "Beta(1.5, 0.5), 15 clusters x 4 episodes",
+    "wilson_coverage": 0.8167,
+    "episode_bootstrap_coverage": 0.8267,
+    "scene_cluster_bootstrap_coverage": 0.8933
+  }
+}
